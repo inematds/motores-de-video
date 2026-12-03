@@ -305,6 +305,17 @@ Kit com skill para o Claude Code que transforma uma pergunta "E se…?" num reel
   - [E se a Lua sumisse? Animação 3D feita só com código](https://www.youtube.com/watch?v=nUsGrdZ-8MY) — INEMA FTD, 06/11/2026, 9:16
   - [E se a Terra não tivesse inclinação? Animação 3D feita só com código](https://www.youtube.com/watch?v=BmSeV6r0FdQ) — INEMA FTD, 06/11/2026, 9:16
 
+#### 🧩 como-funciona-3d
+
+Transforma um roteiro em filme 3D de desenho animado que desmonta um objeto e mostra o que tem dentro. As peças são montadas por código e cada uma entra na tela quando a narração diz o nome dela, sem gerador de vídeo com IA.
+
+- **Serve para:** Explicar como uma coisa funciona por dentro: um drone, uma lanterna, o seu produto.
+- **Formato:** 9:16
+- **Avatar:** Não
+- **Como é acionado:** Terminal (pedido pronto para colar no Claude Code ou Codex)
+- **Repositório:** [github.com/inematds/como-funciona-3d](https://github.com/inematds/como-funciona-3d)
+- Ainda sem vídeo publicado no YouTube por este motor; o filme completo do drone (2 min 3 s) está no guia do projeto.
+
 #### 🎙️ video-sem-rosto
 
 Kit que ensina o Claude Code a fazer explicativos na horizontal sem gravar nada: voz clonada gerada no computador, a página real do site, imagens 3D e legenda sincronizada.

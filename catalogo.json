@@ -236,6 +236,17 @@
       "excluir": ["3YxZzKGvzXM", "sdyzJweL050", "C_1Dx3azLOw"]
     },
     {
+      "id": "como-funciona-3d", "grupo": "codigo", "emoji": "🧩",
+      "nome": "como-funciona-3d",
+      "oque": "Transforma um roteiro em filme 3D de desenho animado que desmonta um objeto e mostra o que tem dentro. As peças são montadas por código e cada uma entra na tela quando a narração diz o nome dela, sem gerador de vídeo com IA.",
+      "serve": "Explicar como uma coisa funciona por dentro: um drone, uma lanterna, o seu produto.",
+      "formato": "9:16", "avatar": "Não",
+      "acionamento": "Terminal (pedido pronto para colar no Claude Code ou Codex)",
+      "repo": "https://github.com/inematds/como-funciona-3d",
+      "regras": {"origem": ["/como-funciona-3d/"]},
+      "nota_exemplos": "Ainda sem vídeo publicado no YouTube por este motor; o filme completo do drone (2 min 3 s) está no guia do projeto."
+    },
+    {
       "id": "video-sem-rosto", "grupo": "codigo", "emoji": "🎙️",
       "nome": "video-sem-rosto",
       "oque": "Kit que ensina o Claude Code a fazer explicativos na horizontal sem gravar nada: voz clonada gerada no computador, a página real do site, imagens 3D e legenda sincronizada.",

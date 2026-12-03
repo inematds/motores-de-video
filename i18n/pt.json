@@ -51,6 +51,7 @@
       ["Reel de método, em peças, que puxa comentário", "rtex"],
       ["Reel ilustrado, sem avatar gravado", "rtexjp"],
       ["Vídeo sem câmera, escrito em código", "video-codigo"],
+      ["Mostrar como um objeto funciona por dentro, em 3D", "como-funciona-3d"],
       ["Explicativo horizontal sem aparecer", "video-sem-rosto"],
       ["O mesmo vídeo em inglês ou espanhol", "traducao"],
       ["Vídeo diário automático de finanças (há radares de saúde, direito, futebol e contabilidade)", "finviral"]
