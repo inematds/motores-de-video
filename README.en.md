@@ -14,7 +14,7 @@ Full page (engines in cards, with videos): **https://inematds.github.io/motores-
 
 ## The engines
 
-Examples updated on 2026-11-09. Links come from the publication history and open on YouTube.
+Examples updated on 2026-12-03. Links come from the publication history and open on YouTube.
 
 ### Explainers with an avatar
 
@@ -28,9 +28,9 @@ The base engine for explainer videos: the script becomes scenes with illustratio
 - **How it is triggered:** Terminal (agent session) or bot: /explicavideo <assunto> in inemaccbot
 - **Repository:** [github.com/inematds/explicavideos](https://github.com/inematds/explicavideos)
 - **Published examples:**
-  - [Esqueça todas as IAs: chegou o novo rei — Claude Fable 5.2 nos números: custo, esforço #shorts](https://www.youtube.com/watch?v=cgZSgxjXaWs) — INEMA Tec, 2026-11-09, 9:16
-  - [Seu time de bots pela assinatura que você já paga: 193 de 193 testes, sem API (kit grátis)](https://www.youtube.com/watch?v=lA9BHfoVZDo) — INEMA FTD, 2026-11-09, 16:9
-  - [Do chat ao agente em 4 degraus: aprenda do zero, ainda em 2026, sem programar #shorts](https://www.youtube.com/watch?v=FSf-jUT_n6U) — INEMA TDS, 2026-11-09, 9:16
+  - [Pessoas com QI zero estão viciadas no ChatGPT](https://www.youtube.com/watch?v=813p2HqpMP4) — INEMA FTD, 2026-11-24, 16:9
+  - [Promessa de IA pode queimar sua credibilidade: use a escada das quatro assinaturas](https://www.youtube.com/watch?v=6lvVLvCngJg) — INEMA Futuros, 2026-11-23, 16:9
+  - [Eu perguntei 'qual a situação' 68 vezes para a IA: o que você repete e não vê #shorts](https://www.youtube.com/watch?v=cEHKKEnX4GU) — INEMA LOOPY, 2026-11-15, 9:16
 
 #### 🔁 refazvideo
 
@@ -42,9 +42,9 @@ A step-by-step process for an AI agent to remake a reference video as its own ex
 - **How it is triggered:** Terminal (agent session), with a preview and approval before generating the avatar
 - **Repository:** [github.com/inematds/refazvideo](https://github.com/inematds/refazvideo)
 - **Published examples:**
-  - [IA sem censura: como funciona, onde usar e quanto custa](https://www.youtube.com/watch?v=ZsnxZmxcOSQ) — INEMA Tec, 2026-11-09, 16:9
-  - [Como criar agentes de IA que aprendem com os próprios erros](https://www.youtube.com/watch?v=bnLvmYcP4PI) — INEMA FTD, 2026-11-08, 16:9
-  - [MovieFlow: uma frase vira um filme (13 modelos de IA) #shorts](https://www.youtube.com/watch?v=WizdRuVKl1U) — INEMA FTD, 2026-11-06, 9:16
+  - [Criando Jogos com os 4 Modelos do Claude](https://www.youtube.com/watch?v=EiHjb-KYimI) — INEMA TDS, 2026-11-23, 9:16
+  - [Você pode recuperar sua empresa no ChatGPT (fiz com a minha)](https://www.youtube.com/watch?v=b76_IUEDREU) — lives12, 2026-11-22, 16:9
+  - [A IA travou no limite? Veja quando uma rota reserva resolve](https://www.youtube.com/watch?v=R_Mf8iMYAQk) — INEMA FTD, 2026-11-19, 16:9
 
 #### 🗺️ r7exp
 
@@ -56,7 +56,7 @@ A visual explainer that teaches options: a chart that works like a map, the same
 - **How it is triggered:** Terminal (agent session); engine still in prototype
 - **Repository:** [github.com/inematds/r7exp](https://github.com/inematds/r7exp)
 - **Published examples:**
-  - [A IA descobre. E você? #shorts](https://www.youtube.com/watch?v=0aE_BstdJkY) — INEMA Futuros, 2026-11-04, 9:16
+  - [A agulha de 1917 que a IA resolveu #shorts](https://www.youtube.com/watch?v=4n5asoQAVfA) — INEMA Futuros, 2026-11-12, 9:16
   - [A IA resolveu 100 anos de ciência? As 3 descobertas explicadas no mapa](https://www.youtube.com/watch?v=PJIsN8MMHVE) — INEMA Futuros, 2026-10-29, 16:9
   - [PHP2Shell: seu site está exposto? Veja como se proteger](https://www.youtube.com/watch?v=YkqpuErgrqE) — INEMA TDS, 2026-10-23, 16:9
 
@@ -86,9 +86,9 @@ A reel production line with a 7-step hook script, from an opening hook with a nu
 - **How it is triggered:** Terminal (/r7ex) or bot: /r7ex <tema> in inemaccbot; queued publishing with a timer
 - **Repository:** [github.com/inematds/r7ex](https://github.com/inematds/r7ex)
 - **Published examples:**
-  - [Para de criar app de IA: os 13 negócios com IA do pior ao melhor #shorts](https://www.youtube.com/watch?v=9xtleXd3Kaw) — INEMA FTD, 2026-11-08, 9:16
-  - [Seu prompt não é cadeado: 5 travas para o agente de IA #shorts](https://www.youtube.com/watch?v=CxjmcmF-GWg) — INEMA Tec, 2026-11-08, 9:16
-  - [Ex-chefe do Google avisa: NÃO estamos prontos para a IA #shorts](https://www.youtube.com/watch?v=0VdykM91Gzw) — INEMA Futuros, 2026-11-08, 9:16
+  - [Enxame de agentes pode quebrar sua empresa: a ideia é genial, a conta não #shorts](https://www.youtube.com/watch?v=AR2vGZMOe9k) — INEMA Tec, 2026-11-17, 9:16
+  - [Essa placa de R$ 256 vira um robô que conversa (e não paga API) #shorts](https://www.youtube.com/watch?v=ckhcNbClXNs) — INEMA Robot, 2026-11-15, 9:16
+  - [Minha IA anotou 199 erros e aprendeu com eles #shorts](https://www.youtube.com/watch?v=Y7VrT6ljwlM) — INEMA FTD, 2026-11-12, 9:16
 
 #### 🧩 rtex
 
@@ -100,9 +100,9 @@ An "N pieces" reel: one topic per video, a strong hook in the opening frame, the
 - **How it is triggered:** Terminal or bot: /rtex <tema> in inemaccbot; queued with a timer
 - **Repository:** [github.com/inematds/rtex](https://github.com/inematds/rtex)
 - **Published examples:**
-  - [Seu design virou colagem: coloque critério antes do efeito #shorts](https://www.youtube.com/watch?v=DLPw-sI_TJI) — INEMA FTD, 2026-11-09, 9:16
-  - [Pare de pedir slide assim pro Claude: 3 peças pra ter a sua cara #shorts](https://www.youtube.com/watch?v=mz2WjAoNwok) — INEMA Tec, 2026-11-06, 9:16
-  - [Pare de disparar em volume para lista fria: prospecte por sinal com IA #shorts](https://www.youtube.com/watch?v=dydHb8BkkJk) — INEMA TDS, 2026-11-05, 9:16
+  - [VIGIA: seu agente não precisa esperar render (sem créditos) #shorts](https://www.youtube.com/watch?v=fAbHaCgTj74) — INEMA Tec, 2026-11-26, 9:16
+  - [VIGIA: sua IA não precisa esperar (rode sem créditos) #shorts](https://www.youtube.com/watch?v=sRoQb5OZWBw) — INEMA FTD, 2026-11-26, 9:16
+  - [Pare de escolher IA pelo placar: o GPT-6.2 Astra esconde o erro em dobro #shorts](https://www.youtube.com/watch?v=FuH4TTFisDk) — INEMA TDS, 2026-11-18, 9:16
 
 #### 🖌️ rtexjp
 
@@ -143,9 +143,9 @@ Reviews videos from leading finance influencers using transcripts, separates fig
 - **How it is triggered:** Timer: Monday to Friday at 02:00, weekly recap on Saturday
 - **Repository:** [github.com/inematds/finviral](https://github.com/inematds/finviral)
 - **Published examples:**
-  - [US$ 3 trilhões somem de Wall Street: a bolha da IA vai estourar?](https://www.youtube.com/watch?v=lVnzzTdXz9I) — INEMA TIA, 2026-11-09, 9:16
-  - [Selic parada em 13,75%: o que esperar até dezembro, explicado](https://www.youtube.com/watch?v=pZ2ZCs_Udyo) — INEMA TIA, 2026-11-08, 16:9
-  - [Financiamento de imóvel vai de 11% a 15% após a eleição: o que muda](https://www.youtube.com/watch?v=4x2j7Xbq5ng) — INEMA TIA, 2026-11-06, 9:16
+  - [Lucro do BB −66,5% e dólar a R$ 5,60: o que esperar da semana](https://www.youtube.com/watch?v=-Xa6-UV8AiQ) — INEMA TIA, 2026-11-15, 16:9
+  - [Lucro do Banco do Brasil cai 66,5%: o que os 10 maiores esperam agora](https://www.youtube.com/watch?v=VxAnd23wsns) — INEMA TIA, 2026-11-15, 16:9
+  - [Banco do Brasil perde 2/3 do lucro: o que dizem os 10 maiores](https://www.youtube.com/watch?v=24mXNmadvXk) — INEMA TIA, 2026-11-13, 16:9
 
 #### 🩺 saudeviral
 
@@ -157,9 +157,9 @@ The same radar for doctors, nutritionists, and psychologists with the largest au
 - **How it is triggered:** Timer: Monday to Friday at 05:00, weekly recap on Saturday
 - **Repository:** [github.com/inematds/saudeviral](https://github.com/inematds/saudeviral)
 - **Published examples:**
-  - [Seu tipo sanguíneo muda o risco de câncer? O radar da saúde](https://www.youtube.com/watch?v=fN8iKWuTbmg) — INEMA TIA, 2026-11-09, 9:16
-  - [Borderline, luto do vivo e 1.800 degraus | A semana explicada](https://www.youtube.com/watch?v=xgvdLWqTtQw) — INEMA TIA, 2026-11-08, 16:9
-  - [Luto de quem está vivo, borderline e a gema do ovo: a semana da saúde](https://www.youtube.com/watch?v=BC4_4tpDUYE) — INEMA TIA, 2026-11-08, 9:16
+  - [Poluição em SP: Drauzio cita índice acima de 6 vezes a referência](https://www.youtube.com/watch?v=F6gl8FmVRcU) — INEMA TIA, 2026-11-17, 16:9
+  - [1ª geração com QI menor? Telas, ansiedade, café e autismo explicados](https://www.youtube.com/watch?v=05DFvs06g9A) — INEMA TIA, 2026-11-15, 16:9
+  - [76% dos anúncios enganosos e o médico que não existe | Radar Saúde](https://www.youtube.com/watch?v=NojzzNcnjwQ) — INEMA TIA, 2026-11-14, 16:9
 
 #### ⚖️ advviral
 
@@ -171,9 +171,9 @@ Tracks what leading YouTube lawyers say about rights: consumer, social security,
 - **How it is triggered:** Timer: Monday to Friday at 08:00, weekly recap on Saturday
 - **Repository:** [github.com/inematds/advviral](https://github.com/inematds/advviral)
 - **Published examples:**
-  - [Processos contra o INSS mais que dobraram: por que tanta gente vai à Justiça](https://www.youtube.com/watch?v=TE9-6B4NbxM) — INEMA TIA, 2026-11-09, 9:16
-  - [Ataque hacker de US$ 49 mi à cripto: quem paga? | A semana explicada](https://www.youtube.com/watch?v=glv2cyDDECc) — INEMA TIA, 2026-11-08, 16:9
-  - [Aposentadoria com 15 anos paga só 60% da média, e mais 4 direitos](https://www.youtube.com/watch?v=pB4iDtByzyc) — INEMA TIA, 2026-11-07, 16:9
+  - [82% com dívidas não significa atraso: o radar dos advogados](https://www.youtube.com/watch?v=RMTTv7vWu3M) — INEMA TIA, 2026-11-17, 16:9
+  - [7 sinais de todo golpe, PIX e folga da 6x1 | A semana explicada](https://www.youtube.com/watch?v=4e1HEymk8gI) — INEMA TIA, 2026-11-15, 16:9
+  - [Golpista agora espera semanas: os 7 sinais e as regras novas da semana](https://www.youtube.com/watch?v=o-WFTggXQuk) — INEMA TIA, 2026-11-15, 16:9
 
 #### ⚽ futviral
 
@@ -185,8 +185,8 @@ Summarizes what the 10 largest football channels said: Brasileirão, European fo
 - **How it is triggered:** Timer: generates at 9 a.m., publishes at noon
 - **Repository:** [github.com/inematds/futviral](https://github.com/inematds/futviral)
 - **Published examples:**
-  - [Grêmio na zona de rebaixamento e na final de R$ 78 milhões](https://www.youtube.com/watch?v=7VM2auexshA) — Inema Club24, 2026-11-09, 9:16
-  - [FUTVIRAL: Flamengo pode ser campeão no Allianz e Vasco decide hoje](https://www.youtube.com/watch?v=d-J-JeG8dTU) — Inema Club24, 2026-11-08, 9:16
+  - [Corinthians: 50% de risco; Ronaldinho volta e Real reage](https://www.youtube.com/watch?v=tw6__o7UWjI) — Inema Club24, 2026-11-17, 9:16
+  - [R$ 131 milhões urgentes no Corinthians: o alerta de Nicola](https://www.youtube.com/watch?v=z7HUrDgc8y0) — Inema Club24, 2026-11-16, 9:16
   - [Flamengo a 2 vitórias do título no Allianz? A semana explicada](https://www.youtube.com/watch?v=aVWqhfVehwA) — Inema Club24, 2026-11-08, 16:9
 
 #### 🧾 contaviral
@@ -199,9 +199,9 @@ Summarizes what the 10 largest accounting and tax channels said: laws and regula
 - **How it is triggered:** Timer: generates at 10 a.m., publishes at 1 p.m.
 - **Repository:** [github.com/inematds/contaviral](https://github.com/inematds/contaviral)
 - **Published examples:**
-  - [Perdão do MEI: quem parcelou pode parar? E o Seletivo só em fevereiro](https://www.youtube.com/watch?v=0EG5d9CgNLo) — INEMA TIA, 2026-11-09, 9:16
-  - [CBS a 11,34%? A alíquota que assustou e o que mais mudou na semana](https://www.youtube.com/watch?v=noBpqjKgdNQ) — INEMA TIA, 2026-11-08, 9:16
-  - [CBS de 11,34%, inflação e perdão do MEI: a semana contábil explicada](https://www.youtube.com/watch?v=qsYlEy48vaY) — INEMA TIA, 2026-11-08, 16:9
+  - [CBS de 11,3%: quem é do Simples escapa? Não é bem assim](https://www.youtube.com/watch?v=3PNcZ7qC_Ug) — INEMA TIA, 2026-11-10, 16:9
+  - [Perdão do MEI: quem parcelou pode parar? E o Seletivo só em fevereiro](https://www.youtube.com/watch?v=0EG5d9CgNLo) — INEMA TIA, 2026-11-09, 16:9
+  - [CBS a 11,34%? A alíquota que assustou e o que mais mudou na semana](https://www.youtube.com/watch?v=noBpqjKgdNQ) — INEMA TIA, 2026-11-08, 16:9
 
 ### Other lines and series
 
@@ -215,9 +215,9 @@ Turns severe weather alerts into a “crisis room” video: downloads public dat
 - **How it is triggered:** Timers throughout the day (Weather 24 h, Daily Forecast, Weather of the DAY, alerts)
 - **Repository:** [github.com/inematds/eventosextremospub](https://github.com/inematds/eventosextremospub)
 - **Published examples:**
-  - [O clima no mundo 09/11: duna cai sobre barracas em Gaza, enxurrada no Iraque #Shorts](https://www.youtube.com/watch?v=i11SMouAllE) — Eventos Extremos INEMA, 2026-11-09, 9:16
-  - [654 cidades em alerta de tempestade amanhã · Alerta da semana 09/11 #Shorts](https://www.youtube.com/watch?v=E8xsGn0xRXQ) — Eventos Extremos INEMA, 2026-11-09, 9:16
-  - [Clima do dia 09/11: geada em novembro e 0,8 °C na serra catarinense #Shorts](https://www.youtube.com/watch?v=eN05Dt_jM0M) — Eventos Extremos INEMA, 2026-11-09, 9:16
+  - [Até 84,6 km/h previstos em Florianópolis quarta 25 · Alerta da semana 18/11 #Shorts](https://www.youtube.com/watch?v=5g49B4ELzq0) — Eventos Extremos INEMA, 2026-11-18, 9:16
+  - [Clima do dia: chuva forte e risco de granizo no Sul | 18/11 #Shorts](https://www.youtube.com/watch?v=1da8GN7kCf4) — Eventos Extremos INEMA, 2026-11-18, 9:16
+  - [Até 300 mm no oeste do Paraná até 26/11 · Previsão do Dia 18/11 #Shorts](https://www.youtube.com/watch?v=6vSXO3AN_X0) — Eventos Extremos INEMA, 2026-11-18, 9:16
 
 #### 👀 Channel Watcher
 
@@ -229,9 +229,9 @@ Checks a reference channel every day. If there is a new video, it creates an exp
 - **How it is triggered:** Daily timer at 14:00
 - **Repository:** private repository
 - **Published examples:**
-  - [5 palavras e o projeto no ar: por que o prompt curto funciona melhor #shorts](https://www.youtube.com/watch?v=Lw-LdQiyUpA) — INEMA LOOPY, 2026-11-07, 9:16
-  - [Prompt de 5 palavras e zero código: 7 hábitos de quem está no topo da IA](https://www.youtube.com/watch?v=T6d1k8fgVHQ) — INEMA LOOPY, 2026-11-07, 16:9
-  - [A IA desligou 25 apps da TV e achou um minerador escondido: 3 usos que quase ninguém faz](https://www.youtube.com/watch?v=hageCcHOcLE) — INEMA LOOPY, 2026-11-06, 9:16
+  - [Se a sua IA parar amanhã, você para junto: o chefe da Nvidia saiu de repente #shorts](https://www.youtube.com/watch?v=y4c55g72Avo) — INEMA LOOPY, 2026-11-13, 9:16
+  - [O chefe da Nvidia saiu: se o seu trabalho depende de uma IA só, você corre o mesmo risco](https://www.youtube.com/watch?v=564ooqUFe_k) — INEMA LOOPY, 2026-11-13, 16:9
+  - [Sua IA entrega página com cara de coisa barata? Não é dinheiro, é o jeito de pedir](https://www.youtube.com/watch?v=_lB0nRoOCmA) — INEMA LOOPY, 2026-11-12, 16:9
 
 #### 🏙️ historia-timelapse
 
@@ -257,9 +257,9 @@ Turns real stories from the INEMA Aventura archive (2001 to 2012), using adventu
 - **How it is triggered:** Terminal / batch, with publishing to the Aventuras INEMA channel
 - **Repository:** [github.com/inematds/aventurasinemavideo](https://github.com/inematds/aventurasinemavideo)
 - **Published examples:**
-  - [Beto Monteiro vence sob calor de 35°C na Fórmula Truck | Memórias de Aventura #166](https://www.youtube.com/watch?v=vjsykS5_9HU) — Aventuras INEMA, 2026-11-09, 16:9
-  - [Allam Khodair: de 4º a vencedor na Stock Car 2010 | Memórias de Aventura #165](https://www.youtube.com/watch?v=PLPcwWAQgqE) — Aventuras INEMA, 2026-11-09, 16:9
-  - [De Curitiba ao Alasca de moto: 34 mil km em 1997 | Memórias de Aventura #164](https://www.youtube.com/watch?v=iqrvHLIET2Y) — Aventuras INEMA, 2026-11-09, 16:9
+  - [De jipe, ninguém fica para trás | Memórias de Aventura #216](https://www.youtube.com/watch?v=4F3b26cdOoY) — Aventuras INEMA, 2026-11-18, 16:9
+  - [8.500 km em família pelos Andes e pelo Dakar 2009 | Memórias de Aventura #215](https://www.youtube.com/watch?v=uEm8cUZ19r0) — Aventuras INEMA, 2026-11-18, 16:9
+  - [Rumo ao Atacama: moto sem bomba e amigos na estrada | Memórias de Aventura #214](https://www.youtube.com/watch?v=RPIzyb7dkyw) — Aventuras INEMA, 2026-11-18, 16:9
 
 #### 🔥 gitbombando
 
@@ -271,9 +271,9 @@ Every day, it makes the “Trending on GitHub” reel: the 10 projects that gain
 - **How it is triggered:** Timer: generates at 9:00, publishes at 11:00
 - **Repository:** [github.com/inematds/gitbombando](https://github.com/inematds/gitbombando)
 - **Published examples:**
-  - [Caça-apelidos dispara ao topo do GitHub com +4.294 estrelas em um dia #Shorts](https://www.youtube.com/watch?v=W3Mds0R28_A) — INEMA Tec, 2026-11-09, 9:16
-  - [Cloudflare segue no topo e um caça-apelidos invade o pódio: +2.085 estrelas no GitHub #Shorts](https://www.youtube.com/watch?v=vXoQJMnVT1w) — INEMA Tec, 2026-11-08, 9:16
-  - [17.100 estrelas em 7 dias: o controle remoto de todas as IAs lidera o GitHub #Shorts](https://www.youtube.com/watch?v=3FXsmsRC0YA) — INEMA Tec, 2026-11-08, 9:16
+  - [O Google perdeu o topo do GitHub: Univer dispara com +1.878 estrelas em um dia #Shorts](https://www.youtube.com/watch?v=2sGVu3XLxis) — INEMA Tec, 2026-11-16, 9:16
+  - [13.660 estrelas em 7 dias: a Meta abriu o kit de 13 mil apps e lidera o GitHub #Shorts](https://www.youtube.com/watch?v=ppmMYIpofAQ) — INEMA Tec, 2026-11-15, 9:16
+  - [Google dispara no GitHub: +1.875 estrelas em um dia e OpenAI no pódio #Shorts](https://www.youtube.com/watch?v=AaNCUHd_jsE) — INEMA Tec, 2026-11-15, 9:16
 
 ### Videos made with code (no camera)
 
@@ -315,6 +315,17 @@ Turns a script into a 3D cartoon film that takes an object apart and shows what 
 - **How it is triggered:** Terminal (ready-made request to paste into Claude Code or Codex)
 - **Repository:** [github.com/inematds/como-funciona-3d](https://github.com/inematds/como-funciona-3d)
 - No video published on YouTube by this engine yet. The full drone film (2 min 3 s) is in the project guide.
+
+#### 🧸 turma-3d
+
+Turns a one-line story idea into a vertical 3D short of about 30 seconds, with the same cast of toy characters in every episode. The characters, the rooms and the graphics (DAY N badge, message bubble, caption) are built by code. Each scene appears right when the narration says the word. No AI video generator is used.
+
+- **Best for:** A series of short stories with fixed characters: a habit that changes in one day, a school rule, your brand's mascot.
+- **Format:** 9:16
+- **Avatar:** No
+- **How it is triggered:** Terminal (ready-made request to paste into Claude Code or Codex)
+- **Repository:** [github.com/inematds/turma-3d](https://github.com/inematds/turma-3d)
+- The example episode (O café da manhã, 33 s) is in the project guide and is published as a Short on lives3.
 
 #### 🎙️ video-sem-rosto
 

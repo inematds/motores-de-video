@@ -247,6 +247,17 @@
       "nota_exemplos": "Ainda sem vídeo publicado no YouTube por este motor; o filme completo do drone (2 min 3 s) está no guia do projeto."
     },
     {
+      "id": "turma-3d", "grupo": "codigo", "emoji": "🧸",
+      "nome": "turma-3d",
+      "oque": "Transforma uma frase de história num curta 3D vertical de uns 30 segundos com a mesma turma de bonecos de brinquedo em todo episódio. Os bonecos, os cômodos e os gráficos (selo DIA N, balão de mensagem, legenda) são montados por código, e cada cena entra quando a narração diz a palavra, sem gerador de vídeo com IA.",
+      "serve": "Série de histórias curtas com personagens fixos: um hábito que muda num dia, uma regra da escola, o mascote da sua marca.",
+      "formato": "9:16", "avatar": "Não",
+      "acionamento": "Terminal (pedido pronto para colar no Claude Code ou Codex)",
+      "repo": "https://github.com/inematds/turma-3d",
+      "regras": {"origem": ["/turma-3d/"]},
+      "nota_exemplos": "O episódio de exemplo (O café da manhã, 33 s) está no guia do projeto e sai como Short no lives3."
+    },
+    {
       "id": "video-sem-rosto", "grupo": "codigo", "emoji": "🎙️",
       "nome": "video-sem-rosto",
       "oque": "Kit que ensina o Claude Code a fazer explicativos na horizontal sem gravar nada: voz clonada gerada no computador, a página real do site, imagens 3D e legenda sincronizada.",

@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-09",
+  "gerado_em": "2026-12-03",
   "fonte_exemplos": "histórico de publicações do yt-pubx (só vídeos públicos, não reconferidos no ar)",
   "canais": {
     "lives1": {
@@ -91,30 +91,30 @@
       "repo": "https://github.com/inematds/explicavideos",
       "exemplos": [
         {
-          "video_id": "cgZSgxjXaWs",
-          "url": "https://www.youtube.com/watch?v=cgZSgxjXaWs",
-          "titulo": "Esqueça todas as IAs: chegou o novo rei — Claude Fable 5.2 nos números: custo, esforço #shorts",
-          "canal": "lives4",
-          "canal_nome": "INEMA Tec",
-          "data": "2026-11-09",
-          "formato": "9:16"
-        },
-        {
-          "video_id": "lA9BHfoVZDo",
-          "url": "https://www.youtube.com/watch?v=lA9BHfoVZDo",
-          "titulo": "Seu time de bots pela assinatura que você já paga: 193 de 193 testes, sem API (kit grátis)",
+          "video_id": "813p2HqpMP4",
+          "url": "https://www.youtube.com/watch?v=813p2HqpMP4",
+          "titulo": "Pessoas com QI zero estão viciadas no ChatGPT",
           "canal": "lives3",
           "canal_nome": "INEMA FTD",
-          "data": "2026-11-09",
+          "data": "2026-11-24",
           "formato": "16:9"
         },
         {
-          "video_id": "FSf-jUT_n6U",
-          "url": "https://www.youtube.com/watch?v=FSf-jUT_n6U",
-          "titulo": "Do chat ao agente em 4 degraus: aprenda do zero, ainda em 2026, sem programar #shorts",
-          "canal": "lives1",
-          "canal_nome": "INEMA TDS",
-          "data": "2026-11-09",
+          "video_id": "6lvVLvCngJg",
+          "url": "https://www.youtube.com/watch?v=6lvVLvCngJg",
+          "titulo": "Promessa de IA pode queimar sua credibilidade: use a escada das quatro assinaturas",
+          "canal": "lives11",
+          "canal_nome": "INEMA Futuros",
+          "data": "2026-11-23",
+          "formato": "16:9"
+        },
+        {
+          "video_id": "cEHKKEnX4GU",
+          "url": "https://www.youtube.com/watch?v=cEHKKEnX4GU",
+          "titulo": "Eu perguntei 'qual a situação' 68 vezes para a IA: o que você repete e não vê #shorts",
+          "canal": "lives7",
+          "canal_nome": "INEMA LOOPY",
+          "data": "2026-11-15",
           "formato": "9:16"
         }
       ]
@@ -132,31 +132,31 @@
       "repo": "https://github.com/inematds/refazvideo",
       "exemplos": [
         {
-          "video_id": "ZsnxZmxcOSQ",
-          "url": "https://www.youtube.com/watch?v=ZsnxZmxcOSQ",
-          "titulo": "IA sem censura: como funciona, onde usar e quanto custa",
-          "canal": "lives4",
-          "canal_nome": "INEMA Tec",
-          "data": "2026-11-09",
-          "formato": "16:9"
-        },
-        {
-          "video_id": "bnLvmYcP4PI",
-          "url": "https://www.youtube.com/watch?v=bnLvmYcP4PI",
-          "titulo": "Como criar agentes de IA que aprendem com os próprios erros",
-          "canal": "lives3",
-          "canal_nome": "INEMA FTD",
-          "data": "2026-11-08",
-          "formato": "16:9"
-        },
-        {
-          "video_id": "WizdRuVKl1U",
-          "url": "https://www.youtube.com/watch?v=WizdRuVKl1U",
-          "titulo": "MovieFlow: uma frase vira um filme (13 modelos de IA) #shorts",
-          "canal": "lives3",
-          "canal_nome": "INEMA FTD",
-          "data": "2026-11-06",
+          "video_id": "EiHjb-KYimI",
+          "url": "https://www.youtube.com/watch?v=EiHjb-KYimI",
+          "titulo": "Criando Jogos com os 4 Modelos do Claude",
+          "canal": "lives1",
+          "canal_nome": "INEMA TDS",
+          "data": "2026-11-23",
           "formato": "9:16"
+        },
+        {
+          "video_id": "b76_IUEDREU",
+          "url": "https://www.youtube.com/watch?v=b76_IUEDREU",
+          "titulo": "Você pode recuperar sua empresa no ChatGPT (fiz com a minha)",
+          "canal": "lives12",
+          "canal_nome": "lives12",
+          "data": "2026-11-22",
+          "formato": "16:9"
+        },
+        {
+          "video_id": "R_Mf8iMYAQk",
+          "url": "https://www.youtube.com/watch?v=R_Mf8iMYAQk",
+          "titulo": "A IA travou no limite? Veja quando uma rota reserva resolve",
+          "canal": "lives3",
+          "canal_nome": "INEMA FTD",
+          "data": "2026-11-19",
+          "formato": "16:9"
         }
       ]
     },
@@ -173,12 +173,12 @@
       "repo": "https://github.com/inematds/r7exp",
       "exemplos": [
         {
-          "video_id": "0aE_BstdJkY",
-          "url": "https://www.youtube.com/watch?v=0aE_BstdJkY",
-          "titulo": "A IA descobre. E você? #shorts",
+          "video_id": "4n5asoQAVfA",
+          "url": "https://www.youtube.com/watch?v=4n5asoQAVfA",
+          "titulo": "A agulha de 1917 que a IA resolveu #shorts",
           "canal": "lives11",
           "canal_nome": "INEMA Futuros",
-          "data": "2026-11-04",
+          "data": "2026-11-12",
           "formato": "9:16"
         },
         {
@@ -214,30 +214,30 @@
       "repo": "https://github.com/inematds/r7ex",
       "exemplos": [
         {
-          "video_id": "9xtleXd3Kaw",
-          "url": "https://www.youtube.com/watch?v=9xtleXd3Kaw",
-          "titulo": "Para de criar app de IA: os 13 negócios com IA do pior ao melhor #shorts",
-          "canal": "lives3",
-          "canal_nome": "INEMA FTD",
-          "data": "2026-11-08",
-          "formato": "9:16"
-        },
-        {
-          "video_id": "CxjmcmF-GWg",
-          "url": "https://www.youtube.com/watch?v=CxjmcmF-GWg",
-          "titulo": "Seu prompt não é cadeado: 5 travas para o agente de IA #shorts",
+          "video_id": "AR2vGZMOe9k",
+          "url": "https://www.youtube.com/watch?v=AR2vGZMOe9k",
+          "titulo": "Enxame de agentes pode quebrar sua empresa: a ideia é genial, a conta não #shorts",
           "canal": "lives4",
           "canal_nome": "INEMA Tec",
-          "data": "2026-11-08",
+          "data": "2026-11-17",
           "formato": "9:16"
         },
         {
-          "video_id": "0VdykM91Gzw",
-          "url": "https://www.youtube.com/watch?v=0VdykM91Gzw",
-          "titulo": "Ex-chefe do Google avisa: NÃO estamos prontos para a IA #shorts",
-          "canal": "lives11",
-          "canal_nome": "INEMA Futuros",
-          "data": "2026-11-08",
+          "video_id": "ckhcNbClXNs",
+          "url": "https://www.youtube.com/watch?v=ckhcNbClXNs",
+          "titulo": "Essa placa de R$ 256 vira um robô que conversa (e não paga API) #shorts",
+          "canal": "lives6",
+          "canal_nome": "INEMA Robot",
+          "data": "2026-11-15",
+          "formato": "9:16"
+        },
+        {
+          "video_id": "Y7VrT6ljwlM",
+          "url": "https://www.youtube.com/watch?v=Y7VrT6ljwlM",
+          "titulo": "Minha IA anotou 199 erros e aprendeu com eles #shorts",
+          "canal": "lives3",
+          "canal_nome": "INEMA FTD",
+          "data": "2026-11-12",
           "formato": "9:16"
         }
       ]
@@ -255,30 +255,30 @@
       "repo": "https://github.com/inematds/rtex",
       "exemplos": [
         {
-          "video_id": "DLPw-sI_TJI",
-          "url": "https://www.youtube.com/watch?v=DLPw-sI_TJI",
-          "titulo": "Seu design virou colagem: coloque critério antes do efeito #shorts",
-          "canal": "lives3",
-          "canal_nome": "INEMA FTD",
-          "data": "2026-11-09",
-          "formato": "9:16"
-        },
-        {
-          "video_id": "mz2WjAoNwok",
-          "url": "https://www.youtube.com/watch?v=mz2WjAoNwok",
-          "titulo": "Pare de pedir slide assim pro Claude: 3 peças pra ter a sua cara #shorts",
+          "video_id": "fAbHaCgTj74",
+          "url": "https://www.youtube.com/watch?v=fAbHaCgTj74",
+          "titulo": "VIGIA: seu agente não precisa esperar render (sem créditos) #shorts",
           "canal": "lives4",
           "canal_nome": "INEMA Tec",
-          "data": "2026-11-06",
+          "data": "2026-11-26",
           "formato": "9:16"
         },
         {
-          "video_id": "dydHb8BkkJk",
-          "url": "https://www.youtube.com/watch?v=dydHb8BkkJk",
-          "titulo": "Pare de disparar em volume para lista fria: prospecte por sinal com IA #shorts",
+          "video_id": "sRoQb5OZWBw",
+          "url": "https://www.youtube.com/watch?v=sRoQb5OZWBw",
+          "titulo": "VIGIA: sua IA não precisa esperar (rode sem créditos) #shorts",
+          "canal": "lives3",
+          "canal_nome": "INEMA FTD",
+          "data": "2026-11-26",
+          "formato": "9:16"
+        },
+        {
+          "video_id": "FuH4TTFisDk",
+          "url": "https://www.youtube.com/watch?v=FuH4TTFisDk",
+          "titulo": "Pare de escolher IA pelo placar: o GPT-6.2 Astra esconde o erro em dobro #shorts",
           "canal": "lives1",
           "canal_nome": "INEMA TDS",
-          "data": "2026-11-05",
+          "data": "2026-11-18",
           "formato": "9:16"
         }
       ]
@@ -399,31 +399,31 @@
       "repo": "https://github.com/inematds/finviral",
       "exemplos": [
         {
-          "video_id": "lVnzzTdXz9I",
-          "url": "https://www.youtube.com/watch?v=lVnzzTdXz9I",
-          "titulo": "US$ 3 trilhões somem de Wall Street: a bolha da IA vai estourar?",
+          "video_id": "-Xa6-UV8AiQ",
+          "url": "https://www.youtube.com/watch?v=-Xa6-UV8AiQ",
+          "titulo": "Lucro do BB −66,5% e dólar a R$ 5,60: o que esperar da semana",
           "canal": "lives2",
           "canal_nome": "INEMA TIA",
-          "data": "2026-11-09",
-          "formato": "9:16"
-        },
-        {
-          "video_id": "pZ2ZCs_Udyo",
-          "url": "https://www.youtube.com/watch?v=pZ2ZCs_Udyo",
-          "titulo": "Selic parada em 13,75%: o que esperar até dezembro, explicado",
-          "canal": "lives2",
-          "canal_nome": "INEMA TIA",
-          "data": "2026-11-08",
+          "data": "2026-11-15",
           "formato": "16:9"
         },
         {
-          "video_id": "4x2j7Xbq5ng",
-          "url": "https://www.youtube.com/watch?v=4x2j7Xbq5ng",
-          "titulo": "Financiamento de imóvel vai de 11% a 15% após a eleição: o que muda",
+          "video_id": "VxAnd23wsns",
+          "url": "https://www.youtube.com/watch?v=VxAnd23wsns",
+          "titulo": "Lucro do Banco do Brasil cai 66,5%: o que os 10 maiores esperam agora",
           "canal": "lives2",
           "canal_nome": "INEMA TIA",
-          "data": "2026-11-06",
-          "formato": "9:16"
+          "data": "2026-11-15",
+          "formato": "16:9"
+        },
+        {
+          "video_id": "24mXNmadvXk",
+          "url": "https://www.youtube.com/watch?v=24mXNmadvXk",
+          "titulo": "Banco do Brasil perde 2/3 do lucro: o que dizem os 10 maiores",
+          "canal": "lives2",
+          "canal_nome": "INEMA TIA",
+          "data": "2026-11-13",
+          "formato": "16:9"
         }
       ]
     },
@@ -440,31 +440,31 @@
       "repo": "https://github.com/inematds/saudeviral",
       "exemplos": [
         {
-          "video_id": "fN8iKWuTbmg",
-          "url": "https://www.youtube.com/watch?v=fN8iKWuTbmg",
-          "titulo": "Seu tipo sanguíneo muda o risco de câncer? O radar da saúde",
+          "video_id": "F6gl8FmVRcU",
+          "url": "https://www.youtube.com/watch?v=F6gl8FmVRcU",
+          "titulo": "Poluição em SP: Drauzio cita índice acima de 6 vezes a referência",
           "canal": "lives2",
           "canal_nome": "INEMA TIA",
-          "data": "2026-11-09",
-          "formato": "9:16"
-        },
-        {
-          "video_id": "xgvdLWqTtQw",
-          "url": "https://www.youtube.com/watch?v=xgvdLWqTtQw",
-          "titulo": "Borderline, luto do vivo e 1.800 degraus | A semana explicada",
-          "canal": "lives2",
-          "canal_nome": "INEMA TIA",
-          "data": "2026-11-08",
+          "data": "2026-11-17",
           "formato": "16:9"
         },
         {
-          "video_id": "BC4_4tpDUYE",
-          "url": "https://www.youtube.com/watch?v=BC4_4tpDUYE",
-          "titulo": "Luto de quem está vivo, borderline e a gema do ovo: a semana da saúde",
+          "video_id": "05DFvs06g9A",
+          "url": "https://www.youtube.com/watch?v=05DFvs06g9A",
+          "titulo": "1ª geração com QI menor? Telas, ansiedade, café e autismo explicados",
           "canal": "lives2",
           "canal_nome": "INEMA TIA",
-          "data": "2026-11-08",
-          "formato": "9:16"
+          "data": "2026-11-15",
+          "formato": "16:9"
+        },
+        {
+          "video_id": "NojzzNcnjwQ",
+          "url": "https://www.youtube.com/watch?v=NojzzNcnjwQ",
+          "titulo": "76% dos anúncios enganosos e o médico que não existe | Radar Saúde",
+          "canal": "lives2",
+          "canal_nome": "INEMA TIA",
+          "data": "2026-11-14",
+          "formato": "16:9"
         }
       ]
     },
@@ -481,30 +481,30 @@
       "repo": "https://github.com/inematds/advviral",
       "exemplos": [
         {
-          "video_id": "TE9-6B4NbxM",
-          "url": "https://www.youtube.com/watch?v=TE9-6B4NbxM",
-          "titulo": "Processos contra o INSS mais que dobraram: por que tanta gente vai à Justiça",
+          "video_id": "RMTTv7vWu3M",
+          "url": "https://www.youtube.com/watch?v=RMTTv7vWu3M",
+          "titulo": "82% com dívidas não significa atraso: o radar dos advogados",
           "canal": "lives2",
           "canal_nome": "INEMA TIA",
-          "data": "2026-11-09",
-          "formato": "9:16"
-        },
-        {
-          "video_id": "glv2cyDDECc",
-          "url": "https://www.youtube.com/watch?v=glv2cyDDECc",
-          "titulo": "Ataque hacker de US$ 49 mi à cripto: quem paga? | A semana explicada",
-          "canal": "lives2",
-          "canal_nome": "INEMA TIA",
-          "data": "2026-11-08",
+          "data": "2026-11-17",
           "formato": "16:9"
         },
         {
-          "video_id": "pB4iDtByzyc",
-          "url": "https://www.youtube.com/watch?v=pB4iDtByzyc",
-          "titulo": "Aposentadoria com 15 anos paga só 60% da média, e mais 4 direitos",
+          "video_id": "4e1HEymk8gI",
+          "url": "https://www.youtube.com/watch?v=4e1HEymk8gI",
+          "titulo": "7 sinais de todo golpe, PIX e folga da 6x1 | A semana explicada",
           "canal": "lives2",
           "canal_nome": "INEMA TIA",
-          "data": "2026-11-07",
+          "data": "2026-11-15",
+          "formato": "16:9"
+        },
+        {
+          "video_id": "o-WFTggXQuk",
+          "url": "https://www.youtube.com/watch?v=o-WFTggXQuk",
+          "titulo": "Golpista agora espera semanas: os 7 sinais e as regras novas da semana",
+          "canal": "lives2",
+          "canal_nome": "INEMA TIA",
+          "data": "2026-11-15",
           "formato": "16:9"
         }
       ]
@@ -522,21 +522,21 @@
       "repo": "https://github.com/inematds/futviral",
       "exemplos": [
         {
-          "video_id": "7VM2auexshA",
-          "url": "https://www.youtube.com/watch?v=7VM2auexshA",
-          "titulo": "Grêmio na zona de rebaixamento e na final de R$ 78 milhões",
+          "video_id": "tw6__o7UWjI",
+          "url": "https://www.youtube.com/watch?v=tw6__o7UWjI",
+          "titulo": "Corinthians: 50% de risco; Ronaldinho volta e Real reage",
           "canal": "lives24",
           "canal_nome": "Inema Club24",
-          "data": "2026-11-09",
+          "data": "2026-11-17",
           "formato": "9:16"
         },
         {
-          "video_id": "d-J-JeG8dTU",
-          "url": "https://www.youtube.com/watch?v=d-J-JeG8dTU",
-          "titulo": "FUTVIRAL: Flamengo pode ser campeão no Allianz e Vasco decide hoje",
+          "video_id": "z7HUrDgc8y0",
+          "url": "https://www.youtube.com/watch?v=z7HUrDgc8y0",
+          "titulo": "R$ 131 milhões urgentes no Corinthians: o alerta de Nicola",
           "canal": "lives24",
           "canal_nome": "Inema Club24",
-          "data": "2026-11-08",
+          "data": "2026-11-16",
           "formato": "9:16"
         },
         {
@@ -563,27 +563,27 @@
       "repo": "https://github.com/inematds/contaviral",
       "exemplos": [
         {
+          "video_id": "3PNcZ7qC_Ug",
+          "url": "https://www.youtube.com/watch?v=3PNcZ7qC_Ug",
+          "titulo": "CBS de 11,3%: quem é do Simples escapa? Não é bem assim",
+          "canal": "lives2",
+          "canal_nome": "INEMA TIA",
+          "data": "2026-11-10",
+          "formato": "16:9"
+        },
+        {
           "video_id": "0EG5d9CgNLo",
           "url": "https://www.youtube.com/watch?v=0EG5d9CgNLo",
           "titulo": "Perdão do MEI: quem parcelou pode parar? E o Seletivo só em fevereiro",
           "canal": "lives2",
           "canal_nome": "INEMA TIA",
           "data": "2026-11-09",
-          "formato": "9:16"
+          "formato": "16:9"
         },
         {
           "video_id": "noBpqjKgdNQ",
           "url": "https://www.youtube.com/watch?v=noBpqjKgdNQ",
           "titulo": "CBS a 11,34%? A alíquota que assustou e o que mais mudou na semana",
-          "canal": "lives2",
-          "canal_nome": "INEMA TIA",
-          "data": "2026-11-08",
-          "formato": "9:16"
-        },
-        {
-          "video_id": "qsYlEy48vaY",
-          "url": "https://www.youtube.com/watch?v=qsYlEy48vaY",
-          "titulo": "CBS de 11,34%, inflação e perdão do MEI: a semana contábil explicada",
           "canal": "lives2",
           "canal_nome": "INEMA TIA",
           "data": "2026-11-08",
@@ -604,30 +604,30 @@
       "repo": "https://github.com/inematds/eventosextremospub",
       "exemplos": [
         {
-          "video_id": "i11SMouAllE",
-          "url": "https://www.youtube.com/watch?v=i11SMouAllE",
-          "titulo": "O clima no mundo 09/11: duna cai sobre barracas em Gaza, enxurrada no Iraque #Shorts",
+          "video_id": "5g49B4ELzq0",
+          "url": "https://www.youtube.com/watch?v=5g49B4ELzq0",
+          "titulo": "Até 84,6 km/h previstos em Florianópolis quarta 25 · Alerta da semana 18/11 #Shorts",
           "canal": "lives10",
           "canal_nome": "Eventos Extremos INEMA",
-          "data": "2026-11-09",
+          "data": "2026-11-18",
           "formato": "9:16"
         },
         {
-          "video_id": "E8xsGn0xRXQ",
-          "url": "https://www.youtube.com/watch?v=E8xsGn0xRXQ",
-          "titulo": "654 cidades em alerta de tempestade amanhã · Alerta da semana 09/11 #Shorts",
+          "video_id": "1da8GN7kCf4",
+          "url": "https://www.youtube.com/watch?v=1da8GN7kCf4",
+          "titulo": "Clima do dia: chuva forte e risco de granizo no Sul | 18/11 #Shorts",
           "canal": "lives10",
           "canal_nome": "Eventos Extremos INEMA",
-          "data": "2026-11-09",
+          "data": "2026-11-18",
           "formato": "9:16"
         },
         {
-          "video_id": "eN05Dt_jM0M",
-          "url": "https://www.youtube.com/watch?v=eN05Dt_jM0M",
-          "titulo": "Clima do dia 09/11: geada em novembro e 0,8 °C na serra catarinense #Shorts",
+          "video_id": "6vSXO3AN_X0",
+          "url": "https://www.youtube.com/watch?v=6vSXO3AN_X0",
+          "titulo": "Até 300 mm no oeste do Paraná até 26/11 · Previsão do Dia 18/11 #Shorts",
           "canal": "lives10",
           "canal_nome": "Eventos Extremos INEMA",
-          "data": "2026-11-09",
+          "data": "2026-11-18",
           "formato": "9:16"
         }
       ]
@@ -645,31 +645,31 @@
       "repo": null,
       "exemplos": [
         {
-          "video_id": "Lw-LdQiyUpA",
-          "url": "https://www.youtube.com/watch?v=Lw-LdQiyUpA",
-          "titulo": "5 palavras e o projeto no ar: por que o prompt curto funciona melhor #shorts",
+          "video_id": "y4c55g72Avo",
+          "url": "https://www.youtube.com/watch?v=y4c55g72Avo",
+          "titulo": "Se a sua IA parar amanhã, você para junto: o chefe da Nvidia saiu de repente #shorts",
           "canal": "lives7",
           "canal_nome": "INEMA LOOPY",
-          "data": "2026-11-07",
+          "data": "2026-11-13",
           "formato": "9:16"
         },
         {
-          "video_id": "T6d1k8fgVHQ",
-          "url": "https://www.youtube.com/watch?v=T6d1k8fgVHQ",
-          "titulo": "Prompt de 5 palavras e zero código: 7 hábitos de quem está no topo da IA",
+          "video_id": "564ooqUFe_k",
+          "url": "https://www.youtube.com/watch?v=564ooqUFe_k",
+          "titulo": "O chefe da Nvidia saiu: se o seu trabalho depende de uma IA só, você corre o mesmo risco",
           "canal": "lives7",
           "canal_nome": "INEMA LOOPY",
-          "data": "2026-11-07",
+          "data": "2026-11-13",
           "formato": "16:9"
         },
         {
-          "video_id": "hageCcHOcLE",
-          "url": "https://www.youtube.com/watch?v=hageCcHOcLE",
-          "titulo": "A IA desligou 25 apps da TV e achou um minerador escondido: 3 usos que quase ninguém faz",
+          "video_id": "_lB0nRoOCmA",
+          "url": "https://www.youtube.com/watch?v=_lB0nRoOCmA",
+          "titulo": "Sua IA entrega página com cara de coisa barata? Não é dinheiro, é o jeito de pedir",
           "canal": "lives7",
           "canal_nome": "INEMA LOOPY",
-          "data": "2026-11-06",
-          "formato": "9:16"
+          "data": "2026-11-12",
+          "formato": "16:9"
         }
       ]
     },
@@ -727,30 +727,30 @@
       "repo": "https://github.com/inematds/aventurasinemavideo",
       "exemplos": [
         {
-          "video_id": "vjsykS5_9HU",
-          "url": "https://www.youtube.com/watch?v=vjsykS5_9HU",
-          "titulo": "Beto Monteiro vence sob calor de 35°C na Fórmula Truck | Memórias de Aventura #166",
+          "video_id": "4F3b26cdOoY",
+          "url": "https://www.youtube.com/watch?v=4F3b26cdOoY",
+          "titulo": "De jipe, ninguém fica para trás | Memórias de Aventura #216",
           "canal": "aventuras",
           "canal_nome": "Aventuras INEMA",
-          "data": "2026-11-09",
+          "data": "2026-11-18",
           "formato": "16:9"
         },
         {
-          "video_id": "PLPcwWAQgqE",
-          "url": "https://www.youtube.com/watch?v=PLPcwWAQgqE",
-          "titulo": "Allam Khodair: de 4º a vencedor na Stock Car 2010 | Memórias de Aventura #165",
+          "video_id": "uEm8cUZ19r0",
+          "url": "https://www.youtube.com/watch?v=uEm8cUZ19r0",
+          "titulo": "8.500 km em família pelos Andes e pelo Dakar 2009 | Memórias de Aventura #215",
           "canal": "aventuras",
           "canal_nome": "Aventuras INEMA",
-          "data": "2026-11-09",
+          "data": "2026-11-18",
           "formato": "16:9"
         },
         {
-          "video_id": "iqrvHLIET2Y",
-          "url": "https://www.youtube.com/watch?v=iqrvHLIET2Y",
-          "titulo": "De Curitiba ao Alasca de moto: 34 mil km em 1997 | Memórias de Aventura #164",
+          "video_id": "RPIzyb7dkyw",
+          "url": "https://www.youtube.com/watch?v=RPIzyb7dkyw",
+          "titulo": "Rumo ao Atacama: moto sem bomba e amigos na estrada | Memórias de Aventura #214",
           "canal": "aventuras",
           "canal_nome": "Aventuras INEMA",
-          "data": "2026-11-09",
+          "data": "2026-11-18",
           "formato": "16:9"
         }
       ]
@@ -768,30 +768,30 @@
       "repo": "https://github.com/inematds/gitbombando",
       "exemplos": [
         {
-          "video_id": "W3Mds0R28_A",
-          "url": "https://www.youtube.com/watch?v=W3Mds0R28_A",
-          "titulo": "Caça-apelidos dispara ao topo do GitHub com +4.294 estrelas em um dia #Shorts",
+          "video_id": "2sGVu3XLxis",
+          "url": "https://www.youtube.com/watch?v=2sGVu3XLxis",
+          "titulo": "O Google perdeu o topo do GitHub: Univer dispara com +1.878 estrelas em um dia #Shorts",
           "canal": "lives4",
           "canal_nome": "INEMA Tec",
-          "data": "2026-11-09",
+          "data": "2026-11-16",
           "formato": "9:16"
         },
         {
-          "video_id": "vXoQJMnVT1w",
-          "url": "https://www.youtube.com/watch?v=vXoQJMnVT1w",
-          "titulo": "Cloudflare segue no topo e um caça-apelidos invade o pódio: +2.085 estrelas no GitHub #Shorts",
+          "video_id": "ppmMYIpofAQ",
+          "url": "https://www.youtube.com/watch?v=ppmMYIpofAQ",
+          "titulo": "13.660 estrelas em 7 dias: a Meta abriu o kit de 13 mil apps e lidera o GitHub #Shorts",
           "canal": "lives4",
           "canal_nome": "INEMA Tec",
-          "data": "2026-11-08",
+          "data": "2026-11-15",
           "formato": "9:16"
         },
         {
-          "video_id": "3FXsmsRC0YA",
-          "url": "https://www.youtube.com/watch?v=3FXsmsRC0YA",
-          "titulo": "17.100 estrelas em 7 dias: o controle remoto de todas as IAs lidera o GitHub #Shorts",
+          "video_id": "AaNCUHd_jsE",
+          "url": "https://www.youtube.com/watch?v=AaNCUHd_jsE",
+          "titulo": "Google dispara no GitHub: +1.875 estrelas em um dia e OpenAI no pódio #Shorts",
           "canal": "lives4",
           "canal_nome": "INEMA Tec",
-          "data": "2026-11-08",
+          "data": "2026-11-15",
           "formato": "9:16"
         }
       ]
@@ -881,6 +881,20 @@
       "acionamento": "Terminal (pedido pronto para colar no Claude Code ou Codex)",
       "repo": "https://github.com/inematds/como-funciona-3d",
       "nota_exemplos": "Ainda sem vídeo publicado no YouTube por este motor; o filme completo do drone (2 min 3 s) está no guia do projeto.",
+      "exemplos": []
+    },
+    {
+      "id": "turma-3d",
+      "grupo": "codigo",
+      "emoji": "🧸",
+      "nome": "turma-3d",
+      "oque": "Transforma uma frase de história num curta 3D vertical de uns 30 segundos com a mesma turma de bonecos de brinquedo em todo episódio. Os bonecos, os cômodos e os gráficos (selo DIA N, balão de mensagem, legenda) são montados por código, e cada cena entra quando a narração diz a palavra, sem gerador de vídeo com IA.",
+      "serve": "Série de histórias curtas com personagens fixos: um hábito que muda num dia, uma regra da escola, o mascote da sua marca.",
+      "formato": "9:16",
+      "avatar": "Não",
+      "acionamento": "Terminal (pedido pronto para colar no Claude Code ou Codex)",
+      "repo": "https://github.com/inematds/turma-3d",
+      "nota_exemplos": "O episódio de exemplo (O café da manhã, 33 s) está no guia do projeto e sai como Short no lives3.",
       "exemplos": []
     },
     {
